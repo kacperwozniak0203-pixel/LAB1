@@ -19,3 +19,4 @@ six==1.17.0
 sorl-thumbnail==12.11.0
 sqlparse==0.6.0
 tzdata==2026.5
+whoosh3==3.54.0

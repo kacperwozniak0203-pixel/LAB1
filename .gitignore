@@ -6,3 +6,4 @@ db.sqlite3
 media/
 staticfiles/
 mini-shop/.secret_key
+mini-shop/whoosh_index/
